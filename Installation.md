@@ -58,7 +58,23 @@ chmod +x install.sh
 bash install.sh
 ```
 
-**Note:** The installation will take 10-20 minutes depending on your internet speed and Pi model. You may be prompted for your sudo password.
+The One-Step-Installer will guide you to the complete installation process:
+
+<img width="881" height="523" alt="grafik" src="https://github.com/user-attachments/assets/87df8e6a-f127-4308-a686-7e05b317326e" />
+
+<img width="920" height="560" alt="grafik" src="https://github.com/user-attachments/assets/50bc149d-9a5d-4e06-be6d-f1150e1c4170" />
+
+
+It will install RTL-SDR dependencies, the rs1729 decoders and all required system libraries:
+
+<img width="881" height="559" alt="grafik" src="https://github.com/user-attachments/assets/f4fe5f48-a034-4a01-b552-9d75aa75f50a" />
+
+<img width="871" height="557" alt="grafik" src="https://github.com/user-attachments/assets/f689d2ce-bb80-4970-9e02-46930c1c6638" />
+
+<img width="892" height="552" alt="grafik" src="https://github.com/user-attachments/assets/7de49c6f-9320-497d-9d5a-68ab5878ec00" />
+
+
+**Note:** The installation will take 5-10 minutes depending on your internet speed and Pi model. You may be prompted for your sudo password.
 
 ### Step 4: Configure OpenWXSDR
 
@@ -436,7 +452,6 @@ For issues or questions:
 1. Check the troubleshooting guide
 2. Review logs: `tail -100 logs/openwxsdr.log`
 3. Test components: `python3 scripts/test_components.py`
-4. Contact OpenWX support
 
 ---
 
@@ -462,10 +477,10 @@ For issues or questions:
 ## Tips for Best Results
 
 1. **Antenna Placement:** Higher is better, outdoor if possible
-2. **Timing:** Check https://radiosondy.info/ for launch schedules
+2. **Timing:** Check [https://map.openwx.de/](https://map.openwx.de/) for launch schedules
 3. **Interference:** Keep away from WiFi routers and computers
 4. **Power Supply:** Use official Raspberry Pi power supply (3A for Pi 4)
-5. **Cooling:** Ensure adequate cooling, especially for Pi 4
+5. **Cooling:** Ensure adequate cooling, especially for Pi 4 / 5
 6. **Frequency Verification:** Double-check radiosonde frequencies for your region
 
 ---
