@@ -25,8 +25,8 @@ wget https://github.com/DL2MF/OpenWXSDR/releases/download/openwxsdr/OpenWXSDR-1.
 **Optional: Verify the download** (recommended)
 
 ```bash
-# Download checksum file
-wget http://api.openwx.de/SHA256SUMS.txt
+# Copy the checksum from GitHub releases page:
+echo (sha256:08a69f7b5f071c70ceeb077680a57a00c3e99fd3c221ee4deb1175af858ac337) > SHA256SUMS.txt
 
 # Verify integrity
 sha256sum -c SHA256SUMS.txt
